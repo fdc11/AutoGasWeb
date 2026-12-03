@@ -192,3 +192,23 @@
     .ig-hero-media, .ig-in { animation: none; }
     .ig-split-img img { transition: none; }
 }
+
+
+/* =====================================================================
+   Piezas nuevas compartidas (dic 2026): cifras abajo, 4 convenios,
+   franja de marcas, secciones oscuras con pasos, páginas FISE y Flotas
+   ===================================================================== */
+.ag-stats { border-top: 1px solid #ECECEA; }
+.ag-resp4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ag-dist { display: flex; flex-wrap: wrap; gap: 0.75rem 2.25rem; padding-top: 1.5rem; border-top: 1px solid #DADAD6; font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; letter-spacing: .04em; color: #666; }
+.ag-dark .ig-step { border-top-color: rgba(255, 255, 255, 0.2); }
+.ag-dark .ig-step p { color: rgba(255, 255, 255, 0.72); }
+.ag-nota { margin-top: 1.5rem; }
+.ag-ben4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ag-ben4 b { font-size: 1.5rem; }
+.ag-steps6 { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.75rem; }
+.ag-monto { font-size: 2rem; font-weight: 600; letter-spacing: -.02em; line-height: 1.1; color: var(--ink); }
+@media (max-width: 900px) {
+    .ag-resp4 { grid-template-columns: minmax(0, 1fr); }
+    .ag-ben4, .ag-steps6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
