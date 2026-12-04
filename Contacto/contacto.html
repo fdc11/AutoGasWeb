@@ -8,15 +8,15 @@
     <link rel="apple-touch-icon" href="../apple-touch-icon.png">
     <meta name="theme-color" content="#FFFFFF">
     <meta name="color-scheme" content="light">
-    <title>Cotizar | AutoGas — Cotiza tu conversión a GNV o GLP o tu servicio mecánico</title>
-    <meta name="description" content="Cotiza gratis tu conversión a GNV o GLP, tu cambio de aceite o tu servicio de mecánica en 2 pasos. Te respondemos por WhatsApp desde la sede AutoGas más cercana.">
+    <title>Cotizar | AutoGas — Cotiza tu servicio: conversión a gas, mecánica y mantenimiento</title>
+    <meta name="description" content="Cotiza gratis tu servicio en 2 pasos: conversión a GNV o GLP, cambio de aceite, mecánica, mantenimiento o certificación de gas. Te respondemos por WhatsApp desde la sede AutoGas más cercana.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://autogas-web.vercel.app/Contacto/contacto.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_PE">
     <meta property="og:site_name" content="AutoGas Perú">
-    <meta property="og:title" content="Cotizar | AutoGas — Cotiza tu conversión a GNV o GLP o tu servicio mecánico">
-    <meta property="og:description" content="Cotiza gratis tu conversión a GNV o GLP, tu cambio de aceite o tu servicio de mecánica en 2 pasos. Te respondemos por WhatsApp desde la sede AutoGas más cercana.">
+    <meta property="og:title" content="Cotizar | AutoGas — Cotiza tu servicio: conversión a gas, mecánica y mantenimiento">
+    <meta property="og:description" content="Cotiza gratis tu servicio en 2 pasos: conversión a GNV o GLP, cambio de aceite, mecánica, mantenimiento o certificación de gas. Te respondemos por WhatsApp desde la sede AutoGas más cercana.">
     <meta property="og:image" content="https://autogas-web.vercel.app/Inicio/Imagenes/AutoGasBanner.webp">
     <meta property="og:url" content="https://autogas-web.vercel.app/Contacto/contacto.html">
     <meta property="og:image:alt" content="Taller AutoGas Perú">
@@ -34,7 +34,7 @@
     <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="../Comun/comun.css?v=20261106-2">
     <link rel="stylesheet" href="../Comun/corporativo.css?v=20261109-1">
-    <link rel="stylesheet" href="contacto.css?v=20261113-1">
+    <link rel="stylesheet" href="contacto.css?v=20261204-1">
     <script type="application/ld+json">
 {
       "@context": "https://schema.org",
@@ -123,8 +123,8 @@
                 <nav class="ct-crumbs ig-in" aria-label="Estás aquí">
                     <a href="../Inicio/inicio.html">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Cotizar</span>
                 </nav>
-                <h1 class="ig-hero-title ig-in ig-d1" id="heroTitulo">Cotiza tu conversión</h1>
-                <p class="ig-hero-text ig-in ig-d2">Cuéntanos de tu auto en 2 pasos y te respondemos por WhatsApp con el precio. Sin costo y sin compromiso.</p>
+                <h1 class="ig-hero-title ig-in ig-d1" id="heroTitulo">Cotiza tu servicio</h1>
+                <p class="ig-hero-text ig-in ig-d2">Cuéntanos qué necesita tu auto en 2 pasos y te respondemos por WhatsApp con el precio. Sin costo y sin compromiso.</p>
             </div>
         </section>
 
@@ -136,13 +136,13 @@
                     <p class="ig-lbl">Cómo funciona</p>
                     <h2 class="ig-h2 ct-h2">Tu precio en tres pasos</h2>
                     <ol class="como-funciona">
-                        <li><span class="cf-num">01</span><span><strong>Nos cuentas de tu auto</strong>Dos pasos, menos de un minuto.</span></li>
+                        <li><span class="cf-num">01</span><span><strong>Nos cuentas qué necesitas</strong>El servicio y tu auto, en menos de un minuto.</span></li>
                         <li><span class="cf-num">02</span><span><strong>Te respondemos por WhatsApp</strong>La sede que elijas te manda el precio y resuelve tus dudas.</span></li>
                         <li><span class="cf-num">03</span><span><strong>Agendas tu cita</strong>Eliges el día y llevas tu auto al taller.</span></li>
                     </ol>
                     <div class="aviso-fise">
                         <span class="aviso-fise-logo">FISE</span>
-                        <div><p class="aviso-fise-t">¿Quieres financiar tu conversión?</p><p>Somos taller del convenio FISE y te ayudamos con el trámite.</p><a class="ig-more" href="../Inicio/inicio.html#fise">Ver cómo funciona <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+                        <div><p class="aviso-fise-t">¿Quieres financiar tu conversión?</p><p>Somos taller del convenio FISE y te ayudamos con el trámite.</p><a class="ig-more" href="../FISE/fise.html">Ver cómo funciona <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
                     </div>
                     <p class="directo-titulo">¿Prefieres escribir directo?</p>
                     <ul class="directo">
@@ -157,7 +157,7 @@
 
                 <div class="cotizar-caja">
                     <!-- Formulario: al enviar abre WhatsApp de la sede elegida con el mensaje listo -->
-                    <form id="cotForm" novalidate>
+                    <form id="cotForm" novalidate autocomplete="off">
                         <div class="progreso">
                             <p class="progreso-paso" id="progresoPaso">Paso 1 de 2</p>
                             <p class="progreso-sigue" id="progresoSigue">Sigue: tus datos</p>
@@ -166,16 +166,18 @@
 
                         <!-- PASO 1 -->
                         <div class="paso" id="paso1">
-                            <h2 class="paso-titulo" id="formTitulo" tabindex="-1">Tu auto</h2>
+                            <h2 class="paso-titulo" id="formTitulo" tabindex="-1">Tu servicio y tu auto</h2>
 
                             <fieldset class="grupo">
                                 <legend>¿Qué necesitas?</legend>
                                 <div class="opciones">
-                                    <label class="opcion"><input type="radio" name="servicio" value="Conversión a GLP"><span>Conversión a GLP</span></label>
                                     <label class="opcion"><input type="radio" name="servicio" value="Conversión a GNV"><span>Conversión a GNV</span></label>
+                                    <label class="opcion"><input type="radio" name="servicio" value="Conversión a GLP"><span>Conversión a GLP</span></label>
+                                    <label class="opcion"><input type="radio" name="servicio" value="Cambio de aceite"><span>Cambio de aceite</span></label>
                                     <label class="opcion"><input type="radio" name="servicio" value="Mecánica general"><span>Mecánica general</span></label>
                                     <label class="opcion"><input type="radio" name="servicio" value="Mantenimiento de gas"><span>Mantenimiento de gas</span></label>
-                                    <label class="opcion"><input type="radio" name="servicio" value="Otro"><span>Otro</span></label>
+                                    <label class="opcion"><input type="radio" name="servicio" value="Certificación de gas"><span>Certificación de gas</span></label>
+                                    <label class="opcion"><input type="radio" name="servicio" value="Otro servicio"><span>Otro servicio</span></label>
                                 </div>
                                 <p class="campo-error" id="err-servicio" role="alert"></p>
                             </fieldset>
@@ -233,12 +235,12 @@
                             <div class="campos">
                             <div class="campo">
                                 <label for="nombre">Nombre</label>
-                                <input id="nombre" name="nombre" type="text" placeholder="Carlos Ramírez" autocomplete="name">
+                                <input id="nombre" name="nombre" type="text" placeholder="Carlos Ramírez" autocomplete="off">
                                 <p class="campo-error" id="err-nombre" role="alert"></p>
                             </div>
                             <div class="campo">
                                 <label for="celular">Celular</label>
-                                <input id="celular" name="celular" type="tel" placeholder="987 654 321" autocomplete="tel" inputmode="numeric" maxlength="11">
+                                <input id="celular" name="celular" type="tel" placeholder="987 654 321" autocomplete="off" inputmode="numeric" maxlength="11">
                                 <p class="campo-error" id="err-celular" role="alert"></p>
                             </div>
                             </div>
@@ -259,11 +261,11 @@
                             <div class="campos">
                             <div class="campo">
                                 <label for="fecha">Fecha preferida <span class="opcional">(opcional)</span></label>
-                                <input id="fecha" name="fecha" type="date">
+                                <input id="fecha" name="fecha" type="date" autocomplete="off">
                             </div>
                             <div class="campo">
                                 <label for="nota">Comentario <span class="opcional">(opcional)</span></label>
-                                <input id="nota" name="nota" type="text" placeholder="Ej.: solo puedo en la tarde" maxlength="200">
+                                <input id="nota" name="nota" type="text" placeholder="Ej.: solo puedo en la tarde" maxlength="200" autocomplete="off">
                             </div>
                             </div>
 
@@ -315,13 +317,12 @@
                     </details>
                     
                     <details class="ct-faq" name="faq">
-                        <summary>¿Cuánto cuesta la conversión?<span class="ct-faq-pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-                        <p>Depende del motor y del tipo de kit. Por eso te pedimos marca, modelo y año: con eso la sede te da un precio exacto.</p>
+                        <summary>¿Cuánto cuesta el servicio?<span class="ct-faq-pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+                        <p>Depende del servicio y de tu vehículo. Por eso te pedimos marca, modelo y año: con eso la sede te da un precio exacto, sin costo.</p>
                     </details>
-                    <!-- PENDIENTE: requisitos FISE -->
                     <details class="ct-faq" name="faq">
-                        <summary>¿Puedo financiarla con FISE?<span class="ct-faq-pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-                        <p>Sí, somos taller del convenio FISE. Si calificas, te ayudamos con el trámite. [REQUISITOS].</p>
+                        <summary>¿Puedo financiar mi conversión con FISE?<span class="ct-faq-pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+                        <p>Sí, si conviertes a GNV: sin cuota inicial, sin intereses y pagando un poco en cada recarga. Tu auto debe ser a gasolina o GLP y admitir un kit de 5.ª generación. FISE no financia GLP ni otros servicios. <a href="../FISE/fise.html">Ver cómo funciona</a>.</p>
                     </details>
                     <!-- PENDIENTE: documentos -->
                     <details class="ct-faq" name="faq">
@@ -411,7 +412,7 @@
     </footer>
 
     <script src="../Comun/comun.js?v=20261102-1" defer></script>
-    <script src="contacto.js?v=20261113-1" defer></script>
+    <script src="contacto.js?v=20261204-1" defer></script>
 </body>
 
 </html>

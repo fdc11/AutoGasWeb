@@ -194,3 +194,6 @@
 @media (max-width: 600px) {
     .listo .acciones { flex-direction: column; }
 }
+
+/* "Otro servicio" ocupa toda la fila para que la lista de 7 opciones no quede coja */
+.grupo:has(input[name="servicio"]) .opcion:last-child { grid-column: 1 / -1; }
