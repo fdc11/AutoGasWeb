@@ -92,7 +92,14 @@
             if (enfocar) tab.focus();
         };
         tabs.forEach((t, i) => {
-            t.addEventListener('click', () => activar(t, false));
+            t.addEventListener('click', () => {
+                activar(t, false);
+                // En celular la ficha queda debajo de la lista: bajamos hasta ella para que se note el cambio
+                if (window.matchMedia('(max-width: 900px)').matches) {
+                    const panel = document.getElementById(t.getAttribute('aria-controls'));
+                    if (panel) requestAnimationFrame(() => panel.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }));
+                }
+            });
             t.addEventListener('keydown', e => {
                 let j = null;
                 if (e.key === 'ArrowDown' || e.key === 'ArrowRight') j = (i + 1) % tabs.length;

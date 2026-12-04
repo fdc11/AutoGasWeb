@@ -74,6 +74,7 @@
     display: flex; flex-direction: column; align-items: center; gap: 0.875rem;
     font-size: 0.9375rem; color: rgba(255, 255, 255, 0.85); pointer-events: none;
 }
+.ig-vmodal-carga[hidden] { display: none; } /* sin esto, display:flex anulaba [hidden] y "Cargando video…" no se iba */
 .ig-vmodal-carga span { width: 3.5rem; height: 3.5rem; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.25); border-top-color: var(--white); animation: igGiro .9s linear infinite; }
 @keyframes igGiro { to { transform: rotate(360deg); } }
 .ig-vmodal-pie { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; }
@@ -264,3 +265,6 @@
     .ig-mq { flex-wrap: wrap; justify-content: center; -webkit-mask-image: none; mask-image: none; }
     .ig-svc-img img, .ig-gal img, .ig-sede-img img { transition: none; }
 }
+
+/* Sedes: al tocar un taller en celular, la página baja hasta su ficha (inicio.js) */
+.ig-sede { scroll-margin-top: calc(var(--header-h, 4.5rem) + 1rem); }
