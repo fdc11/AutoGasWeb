@@ -6,11 +6,6 @@
 
 /* ---------- Portada (oscura y compacta, sin foto) ---------- */
 .lg-hero { position: relative; overflow: hidden; background: #111; color: var(--white); }
-.lg-hero::after {
-    content: ''; position: absolute; right: -10rem; top: -12rem; width: 34rem; height: 34rem; border-radius: 50%;
-    background: radial-gradient(circle, rgba(227, 6, 19, 0.2) 0%, rgba(227, 6, 19, 0) 70%);
-    pointer-events: none;
-}
 .lg-hero-in { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.25rem; padding-block: clamp(3.5rem, 7vw, 5.5rem); }
 .lg-crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0.625rem; font-size: 0.875rem; color: rgba(255, 255, 255, 0.6); }
 .lg-crumbs a { color: inherit; text-decoration: none; transition: color .2s ease; }
